@@ -101,6 +101,9 @@ p = await open("/", { width: 390, height: 844 });
 await shot(p, "fixtures-mobile");
 const overflow = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 check(!overflow, "no horizontal scroll on a phone");
+const blurred = await p.evaluate(() => [...document.querySelectorAll("body *")].filter((e) => { const b = getComputedStyle(e).backdropFilter; return b && b !== "none"; }).length);
+check(blurred <= 2, `on a phone only the tab bar blurs what is behind it (${blurred} blurred elements)`);
+check(await p.evaluate(() => getComputedStyle(document.body, "::after").display === "none"), "on a phone the grain layer is off");
 await p.close();
 
 p = await open("/", { width: 1280, height: 900, dark: true });

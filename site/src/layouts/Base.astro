@@ -130,7 +130,7 @@ const nav = [
         }), { rootMargin: "0px 0px -8% 0px" });
         document.querySelectorAll("main > .panel, main > section, main .tiles > .panel, main .steps > li").forEach((el) => { el.classList.add("rv"); io.observe(el); });
         const orbs = document.getElementById("orbs"); let sq = false;
-        addEventListener("scroll", () => { if (!sq) { sq = true; raf(() => { sq = false; orbs.style.transform = `translate3d(0,${(Math.min(scrollY, 2400) * -0.05).toFixed(1)}px,0)`; }); } }, { passive: true });
+        if (!matchMedia("(hover: none), (max-width: 640px)").matches) addEventListener("scroll", () => { if (!sq) { sq = true; raf(() => { sq = false; orbs.style.transform = `translate3d(0,${(Math.min(scrollY, 2400) * -0.05).toFixed(1)}px,0)`; }); } }, { passive: true });
       }
       // theme: Auto, then Light, then Dark. Auto leaves data-theme off so the device decides.
       const modes = ["auto", "light", "dark"], names = { auto: "Auto (follows device)", light: "Light", dark: "Dark" };
@@ -154,7 +154,7 @@ const nav = [
       /* PharmAnalytics look: navy and electric cyan, milky glass by day, navy-tinted glass by night. Green and coral mean gain and loss only. */
       :root {
         --paper: #fafafb; --surface: rgb(255 255 255 / 0.56); --field: rgb(255 255 255 / 0.72); --ink: #0a0a14; --muted: #55556a; --line: rgb(0 0 60 / 0.1);
-        --edge: rgb(0 0 60 / 0.55); --rule: rgb(0 0 92 / 0.14); --on-warn: #ffffff; --orb1: rgb(0 191 255 / 0.45); --orb2: rgb(61 123 255 / 0.36); --orb3: rgb(0 0 128 / 0.1); --orb4: rgb(255 246 228 / 0.95); --orb-dot: rgb(0 0 92 / 0.16); --orb-line: rgb(0 0 128 / 0.11); --spec: rgb(255 255 255 / 0.85); --glow-c: 0 110 230; --rip: rgb(0 120 200 / 0.28); --grain: 0.035; --glass-blur: blur(28px) saturate(1.75);
+        --edge: rgb(0 0 60 / 0.55); --rule: rgb(0 0 92 / 0.14); --on-warn: #ffffff; --orb1: rgb(0 191 255 / 0.45); --orb2: rgb(61 123 255 / 0.36); --orb3: rgb(0 0 128 / 0.1); --orb4: rgb(255 246 228 / 0.95); --orb-dot: rgb(0 0 92 / 0.16); --orb-line: rgb(0 0 128 / 0.11); --spec: rgb(255 255 255 / 0.85); --glow-c: 0 110 230; --rip: rgb(0 120 200 / 0.28); --grain: 0.035; --surface-lite: rgb(255 255 255 / 0.8); --glass-blur: blur(28px) saturate(1.75);
         --mesh: radial-gradient(70% 46% at 12% -4%, rgb(0 0 128 / 0.07), transparent 70%),
           radial-gradient(52% 38% at 96% 6%, rgb(0 0 92 / 0.06), transparent 72%),
           radial-gradient(60% 40% at 70% 108%, rgb(0 191 255 / 0.12), transparent 70%);
@@ -171,7 +171,7 @@ const nav = [
       @media (prefers-color-scheme: dark) {
         :root:not([data-theme="light"]) {
           --paper: #06060f; --surface: rgb(12 12 48 / 0.5); --field: rgb(255 255 255 / 0.09); --ink: #ffffff; --muted: #a9acc9; --line: rgb(160 190 255 / 0.14);
-          --edge: rgb(255 255 255 / 0.45); --rule: rgb(255 255 255 / 0.2); --on-warn: #1f0700; --orb1: rgb(0 191 255 / 0.3); --orb2: rgb(61 123 255 / 0.38); --orb3: rgb(0 0 128 / 0.55); --orb4: rgb(255 246 228 / 0.08); --orb-dot: rgb(160 200 255 / 0.2); --orb-line: rgb(120 200 255 / 0.26); --spec: rgb(120 210 255 / 0.22); --glow-c: 0 150 255; --rip: rgb(0 191 255 / 0.35); --grain: 0.06;
+          --edge: rgb(255 255 255 / 0.45); --rule: rgb(255 255 255 / 0.2); --on-warn: #1f0700; --orb1: rgb(0 191 255 / 0.3); --orb2: rgb(61 123 255 / 0.38); --orb3: rgb(0 0 128 / 0.55); --orb4: rgb(255 246 228 / 0.08); --orb-dot: rgb(160 200 255 / 0.2); --orb-line: rgb(120 200 255 / 0.26); --spec: rgb(120 210 255 / 0.22); --glow-c: 0 150 255; --rip: rgb(0 191 255 / 0.35); --grain: 0.06; --surface-lite: rgb(12 12 48 / 0.86);
           --mesh: radial-gradient(70% 46% at 12% -4%, rgb(0 0 160 / 0.4), transparent 70%),
             radial-gradient(52% 38% at 96% 6%, rgb(0 0 92 / 0.5), transparent 72%),
             radial-gradient(60% 40% at 70% 108%, rgb(0 191 255 / 0.08), transparent 70%);
@@ -186,7 +186,7 @@ const nav = [
       }
       :root[data-theme="dark"] {
         --paper: #06060f; --surface: rgb(12 12 48 / 0.5); --field: rgb(255 255 255 / 0.09); --ink: #ffffff; --muted: #a9acc9; --line: rgb(160 190 255 / 0.14);
-        --edge: rgb(255 255 255 / 0.45); --rule: rgb(255 255 255 / 0.2); --on-warn: #1f0700; --orb1: rgb(0 191 255 / 0.3); --orb2: rgb(61 123 255 / 0.38); --orb3: rgb(0 0 128 / 0.55); --orb4: rgb(255 246 228 / 0.08); --orb-dot: rgb(160 200 255 / 0.2); --orb-line: rgb(120 200 255 / 0.26); --spec: rgb(120 210 255 / 0.22); --glow-c: 0 150 255; --rip: rgb(0 191 255 / 0.35); --grain: 0.06;
+        --edge: rgb(255 255 255 / 0.45); --rule: rgb(255 255 255 / 0.2); --on-warn: #1f0700; --orb1: rgb(0 191 255 / 0.3); --orb2: rgb(61 123 255 / 0.38); --orb3: rgb(0 0 128 / 0.55); --orb4: rgb(255 246 228 / 0.08); --orb-dot: rgb(160 200 255 / 0.2); --orb-line: rgb(120 200 255 / 0.26); --spec: rgb(120 210 255 / 0.22); --glow-c: 0 150 255; --rip: rgb(0 191 255 / 0.35); --grain: 0.06; --surface-lite: rgb(12 12 48 / 0.86);
         --mesh: radial-gradient(70% 46% at 12% -4%, rgb(0 0 160 / 0.4), transparent 70%),
           radial-gradient(52% 38% at 96% 6%, rgb(0 0 92 / 0.5), transparent 72%),
           radial-gradient(60% 40% at 70% 108%, rgb(0 191 255 / 0.08), transparent 70%);
@@ -303,7 +303,7 @@ const nav = [
         .topbar-inner { gap: 0 12px; }
         /* the main sections become a thumb-reach tab bar; five items at most, each with an icon and a label */
         nav { position: fixed; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 30; flex: none; flex-wrap: nowrap; gap: 0; justify-content: space-around;
-          padding: 4px; border-radius: 24px; background: linear-gradient(180deg, var(--gloss), transparent 60%), var(--surface); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+          padding: 4px; border-radius: 24px; background: linear-gradient(180deg, var(--gloss), transparent 60%), var(--surface); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4);
           border: 1px solid var(--line); box-shadow: 0 12px 32px -12px rgb(0 0 80 / 0.5), inset 0 1px 0 var(--rim1); }
         nav a { flex: 1 1 0; min-width: 0; flex-direction: column; justify-content: center; gap: 2px; min-height: 52px; padding: 4px 2px; border-radius: 20px;
           font-size: 0.72rem; line-height: 1.1; text-align: center; }
@@ -330,6 +330,16 @@ const nav = [
         :root { --surface: #ffffff; --field: #ffffff; --line: #d6d8e6; }
         @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --surface: #12123a; --field: #12123a; --line: #2a2a5a; } }
         :root[data-theme="dark"] { --surface: #12123a; --field: #12123a; --line: #2a2a5a; }
+      }
+      /* Phones and touch screens: no blur behind cards, no grain, a still background. Dozens of blurred cards over a moving, grainy layer
+         can exhaust a phone's graphics memory and make the browser reload the page, so only the tab bar keeps its glass. */
+      @media (hover: none), (max-width: 640px) {
+        :root { --glass-blur: none; }
+        body::after { display: none; }
+        .orbs { will-change: auto; transform: none !important; }
+        .orbs::before, .orbs::after, .orbring { display: none; }
+        .o { animation: none !important; }
+        .panel:not(.hero), .card, .bet, .topbar { background: var(--surface-lite) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
       }
       @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
     </style>
