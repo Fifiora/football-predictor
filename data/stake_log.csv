@@ -34,8 +34,8 @@ E0-20261129-Brighton-Newcastle,E0,Brighton,Newcastle,2026-11-29 00:00:00,H,0.579
 I1-20261129-Roma-Monza,I1,Roma,Monza,2026-11-29 00:00:00,H,0.7953,1.18,2.69,2026-11-27 16:49:01,0.0,3.17
 I1-20261129-Sassuolo-Napoli,I1,Sassuolo,Napoli,2026-11-29 00:00:00,A,0.5697,1.67,2.55,2026-11-27 16:49:01,1.0,0.0
 SP1-20261129-La Coruna-Barcelona,SP1,La Coruna,Barcelona,2026-11-29 00:00:00,A,0.6719,1.2,2.42,2026-11-27 16:49:01,2.0,2.9
-E0-20261202-Brentford-Arsenal,E0,Brentford,Arsenal,2026-12-02 00:00:00,A,0.5509,1.91,4.32,2026-12-01 11:19:33,,
-E0-20261202-Chelsea-Crystal Palace,E0,Chelsea,Crystal Palace,2026-12-02 00:00:00,H,0.6629,1.57,4.1,2026-12-01 11:19:33,,
-E0-20261202-Liverpool-Sunderland,E0,Liverpool,Sunderland,2026-12-02 00:00:00,H,0.6611,1.3,3.89,2026-12-01 11:19:33,,
-E0-20261202-Manchester City-Leeds,E0,Manchester City,Leeds,2026-12-02 00:00:00,H,0.6778,1.62,3.7,2026-12-01 11:19:33,,
-SP1-20261202-Barcelona-Ath Madrid,SP1,Barcelona,Ath Madrid,2026-12-02 00:00:00,H,0.6841,1.4,3.51,2026-12-01 11:19:33,,
+E0-20261202-Brentford-Arsenal,E0,Brentford,Arsenal,2026-12-02 00:00:00,A,0.5509,1.91,4.32,2026-12-01 11:19:33,1.0,0.0
+E0-20261202-Chelsea-Crystal Palace,E0,Chelsea,Crystal Palace,2026-12-02 00:00:00,H,0.6629,1.57,4.1,2026-12-01 11:19:33,0.0,6.44
+E0-20261202-Liverpool-Sunderland,E0,Liverpool,Sunderland,2026-12-02 00:00:00,H,0.6611,1.3,3.89,2026-12-01 11:19:33,0.0,5.06
+E0-20261202-Manchester City-Leeds,E0,Manchester City,Leeds,2026-12-02 00:00:00,H,0.6778,1.62,3.7,2026-12-01 11:19:33,0.0,5.99
+SP1-20261202-Barcelona-Ath Madrid,SP1,Barcelona,Ath Madrid,2026-12-02 00:00:00,H,0.6841,1.4,3.51,2026-12-01 11:19:33,0.0,4.91
