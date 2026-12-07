@@ -1,0 +1,27 @@
+{
+  "data_snapshot": "2026-11-25",
+  "code_version": "1095949",
+  "params": {
+    "backend": "logistic",
+    "C": 10.0
+  },
+  "metrics": {
+    "n_eval": 882,
+    "log_loss": 1.001688892803801,
+    "rps": 0.21911021990336788,
+    "ece": 0.026480356387107353
+  },
+  "trained_on": 2827,
+  "offsets": {
+    "E0": 0.0,
+    "SP1": 25.0,
+    "I1": -25.0,
+    "D1": 0.0,
+    "F1": -75.0,
+    "OTHER": -50.0
+  },
+  "publish_gate": {
+    "ok": true,
+    "reason": "model log loss 0.932 vs base rate 1.018 and pooled Elo 0.934: passes (beats the base rate, matches pooled Elo)"
+  }
+}
