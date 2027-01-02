@@ -104,7 +104,7 @@ E0-20270102-Liverpool-Coventry,E0,Liverpool,Coventry,2027-01-02 00:00:00,H,0.810
 F1-20270102-Lorient-Auxerre,F1,Lorient,Auxerre,2027-01-02 00:00:00,H,0.5555,1.7,2.35,2027-01-01 15:06:41,,
 F1-20270102-Toulouse-Angers,F1,Toulouse,Angers,2027-01-02 00:00:00,H,0.6082,1.5,2.23,2027-01-01 15:06:41,,
 F1-20270102-Troyes-Rennes,F1,Troyes,Rennes,2027-01-02 00:00:00,A,0.5745,1.95,2.12,2027-01-01 15:06:41,,
-I1-20270102-Roma-Frosinone,I1,Roma,Frosinone,2027-01-02 00:00:00,H,0.718,1.45,2.01,2027-01-01 15:06:41,,
+I1-20270102-Roma-Frosinone,I1,Roma,Frosinone,2027-01-02 00:00:00,H,0.718,1.45,2.01,2027-01-01 15:06:41,0.0,2.91
 SP1-20270102-Espanol-Barcelona,SP1,Espanol,Barcelona,2027-01-02 00:00:00,A,0.7714,1.17,1.91,2027-01-01 15:06:41,,
 SP1-20270102-Sociedad-Osasuna,SP1,Sociedad,Osasuna,2027-01-02 00:00:00,H,0.557,1.6,1.82,2027-01-01 15:06:41,,
 E0-20270103-Manchester City-Tottenham,E0,Manchester City,Tottenham,2027-01-03 00:00:00,H,0.6482,1.65,1.73,2027-01-01 15:06:41,,
